@@ -11,7 +11,8 @@
 * **Owner:** Google LLC
 * **VirusTotal Result:** `0/92` security vendors flagged the domains as malicious.
 
-Note: I know its google, but i still checked on VirusTotal, i see some nasty typosquatting sometimes.
+Note: I know its google, but i still checked on VirusTotal, i see some nasty typosquatting sometimes, and we can never know maybe someone is pretending to be google.
+
 ### Baseline & Record Type Analysis
 * **7-Day Baseline:** `2,861` blocked entries over the last 7 days (`408` blocked queries/day average) vs. `1,032` blocked queries today.
  
