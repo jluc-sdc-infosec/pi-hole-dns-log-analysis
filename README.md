@@ -10,7 +10,7 @@ A home lab deployment of Pi-hole to analyze network DNS logs, monitor blocked do
 ## Homelab Architecture
 
 - **Core Service:** Pi-hole deployed as a Rootful container managed via Podman Quadlets (`systemd`)
-- **Host OS:** openSUSE Leap 16.0, managed remotely via Tailscale SSH and Cockpit.
+- **Host OS:** openSUSE Leap 16.0(upgraded to 16.1), managed remotely via Tailscale SSH and Cockpit.
 - **Host Specs:** Headless HP Pavilion 15 Notebook PC (Intel Core i7-5500U @ 2.40GHz, 12GB RAM, 240GB storage).
 - **Network Role:** Primary network-wide DNS sinkhole at static IP `192.168.0.198` (distributed via TP-Link LAN DHCP), handling query logging, ad/tracker filtering, and per-client IP attribution.
 - **Log Ingestion & Analysis:** View [DNS Analysis](./dns-analysis) & [Threat Intel Sinkholing](./threat-intel-sinkholing/)
@@ -35,7 +35,8 @@ A home lab deployment of Pi-hole to analyze network DNS logs, monitor blocked do
 | GUI Verification (Cockpit) |  CLI Audit (`firewalld`)|
 | :---: | :---: |
 | <img alt="Cockpit Firewall UI" src="https://github.com/user-attachments/assets/08cb7ff9-dcae-4a60-bfa5-631a37fc64ba" /> | <img alt="firewalld CLI audit" src="https://github.com/user-attachments/assets/460bf332-0737-41d3-b1fd-a2097d88d708" /> |
- 
+ > **Update:** `ssh` and `cockpit` were later removed from `eno1` and restricted to `tailscale0` during [Wazuh SIEM](https://github.com/jluc-sdc-infosec/wazuh-podman-quadlets) deployment.
+
    -    Container Isolation (SELinux): SELinux is enabled in permissive mode with private volume labels (:Z),
         isolating Pi-hole's data folders and logging any unauthorized file access attempts to the host audit logs.  
 
