@@ -37,7 +37,7 @@ Proactive OSINT enrichment of external phishing lures (`VirusTotal` + `AbuseIPDB
 * **AbuseIPDB (`0%` Data Center IP):**
  <img width="1745" height="565" alt="image" src="https://github.com/user-attachments/assets/928d0b70-0e73-401c-9731-29836fc0903c" />
 
-* **Pi-hole Blacklist (Wildcard DNS Sinkhole):**
+* **Pi-hole Blacklist ( DNS Sinkhole):**
  <img width="1010" height="389" alt="image" src="https://github.com/user-attachments/assets/70708958-d794-46bc-8414-058be8e1758f" />
 
 
@@ -45,4 +45,4 @@ Proactive OSINT enrichment of external phishing lures (`VirusTotal` + `AbuseIPDB
 
 ## 5. Containment
 * Reported the compromised friend's Steam account to Steam Support.
-* Added `steamcomrnuunity[.]com` as a wildcard denied domain in Pi-hole (`0.0.0.0`).
+* Added `steamcomrnuunity[.]com` to Pi-hole's local regex blacklist so any local query resolves to (`0.0.0.0`).
