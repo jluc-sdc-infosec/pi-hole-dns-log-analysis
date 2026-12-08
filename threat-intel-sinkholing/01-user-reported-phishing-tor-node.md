@@ -21,7 +21,7 @@ Proactive OSINT enrichment of external phishing lures (`VirusTotal` + `AbuseIPDB
 ---
 
 ## 3. Triage & Key Takeaway
-1. **Passive OSINT:** Checked WHOIS, VirusTotal, and AbuseIPDB without touching the URL (`urlscan.io` and `crt.sh` were not run).
+1. **Passive OSINT:** Checked WHOIS, VirusTotal, and AbuseIPDB.
 2. **Preventive Block:** `0/93` VT and a shared Tor exit node are weak proof alone, but the fresh registration, unfamiliar registrar, and lottery lure justified blocking it in Pi-hole.
 
 ---
